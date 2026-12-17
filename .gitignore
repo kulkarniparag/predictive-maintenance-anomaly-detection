@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Virtual environments at any level
+**/.venv/
+**/venv/
+**/env/
+
+# Git
+.git/
+
+# IDE
+.vscode/
+.idea/
+
+# macOS
+.DS_Store
+
+# Temporary files
+*.log
+*.tmp
+
+# Streamlit secrets
+.streamlit/secrets.toml

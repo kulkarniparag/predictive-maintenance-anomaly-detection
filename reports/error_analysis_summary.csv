@@ -1,0 +1,5 @@
+Prediction Result,Air temperature [K],Process temperature [K],Rotational speed [rpm],Torque [Nm],Tool wear [min],Failure Probability
+False Negative,300.66,310.48,1562.33,37.94,188.42,0.11
+False Positive,301.07,310.71,1417.22,49.43,155.4,0.37
+True Negative,299.94,309.97,1542.54,39.23,105.84,0.01
+True Positive,300.76,310.06,1461.84,52.77,145.8,0.61

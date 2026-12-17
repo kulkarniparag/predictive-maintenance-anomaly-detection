@@ -1,0 +1,6 @@
+Air temperature [K],Process temperature [K],Rotational speed [rpm],Torque [Nm],Tool wear [min],Failure Type,Records
+300.3,310.17,1566.17,37.84,216.37,TWF,46
+302.56,310.79,1337.26,53.17,107.19,HDF,115
+300.08,309.95,1763.97,48.51,101.88,PWF,95
+300.04,310.07,1350.33,58.37,207.69,OSF,98
+300.82,310.76,1485.0,43.67,124.47,RNF,19
